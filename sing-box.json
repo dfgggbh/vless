@@ -64,13 +64,13 @@
           "port": 8854,
           "public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
           "reserved": [
-            145,
-            28,
-            184
+            158,
+            170,
+            147
           ]
         }
       ],
-      "private_key": "CHX4RL7eHyUmZoj9L/vBWmHZmF1xcf/d2UoNEp1kOUo=",
+      "private_key": "wFelemsMm4yNz/G9xesmZ7nTMhUrlbRQrh5n1DJG0FM=",
       "tag": "\u26aa\ufe0fTehran",
       "type": "wireguard",
       "workers": 2
@@ -93,13 +93,13 @@
           "port": 4233,
           "public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
           "reserved": [
-            134,
-            172,
-            130
+            120,
+            104,
+            16
           ]
         }
       ],
-      "private_key": "4Eijo7vSM1prTTTnbkPhaKg6Qf6uhylRfWI3LmWV3ns=",
+      "private_key": "eHW6yPYn3XPWccIU6wkpPVGdTEUCtsdVK8WofCV7I0E=",
       "tag": "\ud83d\udfe1Berlin",
       "type": "wireguard",
       "workers": 2
